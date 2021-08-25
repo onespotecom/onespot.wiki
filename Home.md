@@ -1,0 +1,4 @@
+Welcome to the Onespot e commerce Application.  this application is upcoming in India. for providing online portal to all street vendor or Hawkers Vendors to sell there Product in global Market. its free for Starting 3 month. and its fully free for Street Hawkers.
+head office in Udaipur Rajasthan. onespot founder is Mr. Akash Soni.
+Categories:- Fashion - Men , Women , Kids(cloth and shoe) , Accessories (Mobile & computer , Tablet) , Bakery Product's , Decoration Item's , Home Supplies , Pet food & accessories , Grocery item's , DC Projects and accessories , Electronic & electrical ,  Beauty Product , Pan  Masala. After 2.0 Update we will try to Add Food, Vegetable's , And Medical.
+If any one want Job then Drop your resume Gmail :- onespotecom@gmail.com
